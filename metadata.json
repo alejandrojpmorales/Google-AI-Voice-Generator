@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Voiceovers para UNICEF",
+  "description": "Herramienta inteligente para generar locuciones periodísticas, emotivas y urgentes para anuncios de recaudación de UNICEF en diferentes acentos de español y voces de ambos sexos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
